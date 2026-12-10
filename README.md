@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="./assets/readme/projects.svg" width="100%" alt="Six side projects: lirio, mailghost, beltwise, cadence, gatinho and amaze">
+  <img src="./assets/readme/projects.svg" width="100%" alt="Eight side projects: octet, papo, cadence, lirio, mailghost, beltwise, gatinho and amaze">
 </p>
 
-**Open the code:** [lirio](https://github.com/Kelvin-Jesus/lirio) · [mailghost](https://github.com/Kelvin-Jesus/mailghost) · [beltwise](https://github.com/Kelvin-Jesus/beltwise) · [cadence](https://github.com/Kelvin-Jesus/cadence) · [gatinho](https://github.com/Kelvin-Jesus/gatinho) · [amaze](https://github.com/Kelvin-Jesus/amaze)
+**Open the code:** [papo](https://github.com/Kelvin-Jesus/papo) · [lirio](https://github.com/Kelvin-Jesus/lirio) · [mailghost](https://github.com/Kelvin-Jesus/mailghost) · [beltwise](https://github.com/Kelvin-Jesus/beltwise) · [cadence](https://github.com/Kelvin-Jesus/cadence) · [gatinho](https://github.com/Kelvin-Jesus/gatinho) · [amaze](https://github.com/Kelvin-Jesus/amaze)
 
 Also contributing to [Fusion Flow](https://github.com/FusionFlow-app/fusion_flow), an open-source low-code workflow automation platform (Elixir, Phoenix LiveView).
 

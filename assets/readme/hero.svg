@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
   <title id="title">Kelvin Jesus — Software Engineer</title>
-  <desc id="desc">Software engineer from Maringá, Brazil, taking AI features to production with durable queues, blind evals and tests. A REPL card declares his stack and what he is learning.</desc>
+  <desc id="desc">Software engineer from Maringá, Brazil, taking AI features to production with durable queues, blind evals and tests. A REPL card lists the problems he solves: AI that cites its pages, reports instead of slides, and work split fairly.</desc>
   <rect width="1200" height="380" rx="24" fill="#0f1115"/>
   <g id="title-block" transform="translate(64 0)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
     <text x="0" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#8b8f98">~/kelvin-jesus · maringá, br</text>
@@ -10,15 +10,18 @@
     <text x="0" y="276" font-size="24" fill="#d6d3cc">durable queues, blind evals and tests</text>
     <text x="0" y="308" font-size="24" fill="#d6d3cc">that still pass on Monday morning.</text>
   </g>
-  <g id="repl" transform="translate(690 52)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">
-    <rect width="446" height="276" rx="16" fill="#171a21" stroke="#2a2e38"/>
+  <g id="repl" transform="translate(690 36)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">
+    <rect width="446" height="310" rx="16" fill="#171a21" stroke="#2a2e38"/>
     <circle cx="26" cy="26" r="6" fill="#2f3440"/><circle cx="46" cy="26" r="6" fill="#2f3440"/><circle cx="66" cy="26" r="6" fill="#2f3440"/>
-    <text x="28" y="78"><tspan fill="#ffaff3">λ</tspan><tspan fill="#f2efe8"> let me = engineer {</tspan></text>
-    <text x="68" y="112" fill="#f2efe8">years:<tspan x="188"><tspan fill="#f5c26b">5</tspan>,</tspan></text>
-    <text x="68" y="146" fill="#f2efe8">ships:<tspan x="188">[</tspan><tspan fill="#7ee0c3">ts</tspan>, <tspan fill="#7ee0c3">postgres</tspan>, <tspan fill="#7ee0c3">ai</tspan>],</text>
-    <text x="68" y="180" fill="#f2efe8">learning:<tspan x="188">[</tspan><tspan fill="#7ee0c3">gleam</tspan>, <tspan fill="#7ee0c3">wasm</tspan>],</text>
-    <text x="28" y="214" fill="#f2efe8">}</text>
-    <text x="28" y="250" fill="#8b8f98">=&gt; ok</text>
-    <rect x="98" y="233" width="11" height="22" fill="#ffaff3"/>
+    <text x="28" y="66"><tspan fill="#ffaff3">λ</tspan><tspan fill="#f2efe8"> let me = engineer {</tspan></text>
+    <text x="68" y="94" fill="#f2efe8">solves: [</text>
+    <text x="108" y="122" fill="#7ee0c3">"ai that cites pages",</text>
+    <text x="108" y="150" fill="#7ee0c3">"reports, not slides",</text>
+    <text x="108" y="178" fill="#7ee0c3">"work split fairly",</text>
+    <text x="68" y="206" fill="#f2efe8">],</text>
+    <text x="68" y="234" fill="#f2efe8">learning: [<tspan fill="#7ee0c3">gleam</tspan>, <tspan fill="#7ee0c3">wasm</tspan>],</text>
+    <text x="28" y="262" fill="#f2efe8">}</text>
+    <text x="28" y="292" fill="#8b8f98">=&gt; ok</text>
+    <rect x="98" y="275" width="11" height="22" fill="#ffaff3"/>
   </g>
 </svg>
