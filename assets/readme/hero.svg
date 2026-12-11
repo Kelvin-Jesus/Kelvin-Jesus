@@ -1,27 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
   <title id="title">Kelvin Jesus — Software Engineer</title>
-  <desc id="desc">Software engineer from Maringá, Brazil, taking AI features to production with durable queues, blind evals and tests. A REPL card lists the problems he solves: AI that cites its pages, reports instead of slides, and work split fairly.</desc>
+  <desc id="desc">Software engineer from Maringá, Brazil, taking AI features to production with durable queues, blind evals and tests. A terminal card shows production results as passing tests: answers cite their source page, LLM queue p95 wait cut from 39 to 3 minutes, factual errors cut from 6 in 10 to 0, a test suite grown from 0 to 18k, and 43 planted bugs caught.</desc>
   <rect width="1200" height="380" rx="24" fill="#0f1115"/>
   <g id="title-block" transform="translate(64 0)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
     <text x="0" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#8b8f98">~/kelvin-jesus · maringá, br</text>
     <text x="0" y="172" font-size="72" font-weight="700" fill="#f2efe8" letter-spacing="-1.5">Kelvin Jesus</text>
     <rect x="0" y="194" width="56" height="5" rx="2.5" fill="#ffaff3"/>
-    <text x="0" y="244" font-size="24" fill="#d6d3cc">I take AI features past the demo:</text>
-    <text x="0" y="276" font-size="24" fill="#d6d3cc">durable queues, blind evals and tests</text>
-    <text x="0" y="308" font-size="24" fill="#d6d3cc">that still pass on Monday morning.</text>
+    <text x="0" y="248" font-size="28" fill="#d6d3cc">AI engineer · software engineer</text>
   </g>
   <g id="repl" transform="translate(690 36)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20">
     <rect width="446" height="310" rx="16" fill="#171a21" stroke="#2a2e38"/>
     <circle cx="26" cy="26" r="6" fill="#2f3440"/><circle cx="46" cy="26" r="6" fill="#2f3440"/><circle cx="66" cy="26" r="6" fill="#2f3440"/>
-    <text x="28" y="66"><tspan fill="#ffaff3">λ</tspan><tspan fill="#f2efe8"> let me = engineer {</tspan></text>
-    <text x="68" y="94" fill="#f2efe8">solves: [</text>
-    <text x="108" y="122" fill="#7ee0c3">"ai that cites pages",</text>
-    <text x="108" y="150" fill="#7ee0c3">"reports, not slides",</text>
-    <text x="108" y="178" fill="#7ee0c3">"work split fairly",</text>
-    <text x="68" y="206" fill="#f2efe8">],</text>
-    <text x="68" y="234" fill="#f2efe8">learning: [<tspan fill="#7ee0c3">gleam</tspan>, <tspan fill="#7ee0c3">wasm</tspan>],</text>
-    <text x="28" y="262" fill="#f2efe8">}</text>
-    <text x="28" y="292" fill="#8b8f98">=&gt; ok</text>
-    <rect x="98" y="275" width="11" height="22" fill="#ffaff3"/>
+    <text x="28" y="66"><tspan fill="#ffaff3">$</tspan><tspan fill="#f2efe8"> kelvin test --prod</tspan></text>
+    <text x="28" y="104" fill="#d6d3cc" xml:space="preserve"><tspan fill="#7ee0c3">✓</tspan> answers cite their page</text>
+    <text x="28" y="136" fill="#d6d3cc" xml:space="preserve"><tspan fill="#7ee0c3">✓</tspan> llm queue p95  <tspan fill="#f2efe8" font-weight="700">39 → 3 min</tspan></text>
+    <text x="28" y="168" fill="#d6d3cc" xml:space="preserve"><tspan fill="#7ee0c3">✓</tspan> factual errors <tspan fill="#f2efe8" font-weight="700">6/10 → 0</tspan></text>
+    <text x="28" y="200" fill="#d6d3cc" xml:space="preserve"><tspan fill="#7ee0c3">✓</tspan> test suite     <tspan fill="#f2efe8" font-weight="700">0 → 18k</tspan></text>
+    <text x="28" y="232" fill="#d6d3cc" xml:space="preserve"><tspan fill="#7ee0c3">✓</tspan> planted bugs   <tspan fill="#f2efe8" font-weight="700">43 caught</tspan></text>
+    <text x="28" y="276" fill="#8b8f98"><tspan fill="#7ee0c3">5 passed</tspan> · in production</text>
+    <rect x="330" y="259" width="11" height="22" fill="#ffaff3"/>
   </g>
 </svg>

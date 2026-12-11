@@ -1,6 +1,8 @@
 <p align="center">
-  <img src="./assets/readme/hero.svg" width="100%" alt="Kelvin Jesus, software engineer from Maringá, Brazil: takes AI features past the demo with durable queues, blind evals and tests">
+  <img src="./assets/readme/hero.svg" width="100%" alt="Kelvin Jesus, AI engineer and software engineer from Maringá, Brazil: LLM pipelines, RAG, evals, Rust, TypeScript">
 </p>
+
+<p align="center"><b>I take AI features past the demo:</b> durable queues, blind evals and tests that still pass on Monday morning.</p>
 
 <p align="center">
   <a href="https://linkedin.com/in/kelvin-jesus-avelino">LinkedIn</a> ·
@@ -8,11 +10,18 @@
   <a href="https://www.goodreads.com/user/show/200745467-kelvin-jesus">Goodreads</a>
 </p>
 
-<p align="center">
-  <img src="./assets/readme/projects.svg" width="100%" alt="Eight side projects: octet, papo, cadence, lirio, mailghost, beltwise, gatinho and amaze">
-</p>
+## Things I build
 
-**Open the code:** [papo](https://github.com/Kelvin-Jesus/papo) · [lirio](https://github.com/Kelvin-Jesus/lirio) · [mailghost](https://github.com/Kelvin-Jesus/mailghost) · [beltwise](https://github.com/Kelvin-Jesus/beltwise) · [cadence](https://github.com/Kelvin-Jesus/cadence) · [gatinho](https://github.com/Kelvin-Jesus/gatinho) · [amaze](https://github.com/Kelvin-Jesus/amaze)
+| Project | What it does | Stack |
+|---|---|---|
+| [**papo**](https://github.com/Kelvin-Jesus/papo) | A direct P2P line between your Claude Code and your teammate's | Rust |
+| [**cadence**](https://github.com/Kelvin-Jesus/cadence) | Claude Code plugin that picks effort per prompt and warns when to compact | TypeScript |
+| **octet** *(private)* | A light, parallel, always-on AI agent harness for Linux, Android and Termux | Rust |
+| [**lirio**](https://github.com/Kelvin-Jesus/lirio) | A small programming language for learning interpreters and compilers | Go |
+| [**mailghost**](https://github.com/Kelvin-Jesus/mailghost) | Cross-platform CLI for disposable email inboxes | Rust |
+| [**beltwise**](https://github.com/Kelvin-Jesus/beltwise) | Factory automation game in the browser: Wasm simulation, WebGL2, offline PWA | Rust · Wasm |
+| [**gatinho**](https://github.com/Kelvin-Jesus/gatinho) | A desktop cat that types along with you and naps when you leave | Swift |
+| [**amaze**](https://github.com/Kelvin-Jesus/amaze) | Pixel-art spacewalk past 23 astronomical objects, in one HTML file | HTML · JS |
 
 Also contributing to [Fusion Flow](https://github.com/FusionFlow-app/fusion_flow), an open-source low-code workflow automation platform (Elixir, Phoenix LiveView).
 
